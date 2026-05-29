@@ -1,0 +1,53 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model checkpoints and data
+*.pth
+*.pt
+*.pkl
+data/
+*.csv
+
+# Experiment tracking
+wandb/
+.wandb/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+TranNguyenManhCuong/
+*.zip
+
+# Temporary files
+*.tmp
+*.log
