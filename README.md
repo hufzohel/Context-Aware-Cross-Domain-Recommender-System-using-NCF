@@ -41,8 +41,8 @@ A deep learning-based recommendation system that combines multiple data sources 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/hufzohel/Context-Aware-Cross-Domain-Recommender-System-using-NCF.git
+cd Context-Aware-Cross-Domain-Recommender-System-using-NCF
 ```
 
 ### 2. Set Up Virtual Environment
@@ -113,20 +113,6 @@ View results and analysis in Jupyter:
 jupyter notebook visualization.ipynb
 ```
 
-## Testing
-
-Run unit tests to verify functionality:
-```bash
-python -m pytest Test/
-```
-
-Or run individual tests:
-```bash
-python Test/build_test.py
-python Test/data_test.py
-python Test/model_test.py
-```
-
 ## Model Architecture
 
 The model is defined in `model.py` and combines:
@@ -193,10 +179,3 @@ Make sure the `data/` folder contains all required CSV files before running `bui
 - Models are large files; consider using Git LFS for `best_model.pth` if needed
 - Adjust hyperparameters in the training script based on your hardware
 
-## License
-
-Add license information here
-
-## Contact
-
-For questions or issues, please open an issue on GitHub.
